@@ -246,7 +246,7 @@
 
 ## 表格
 
- * 使用HTML"table"元素定義表。
+ * 使用HTML &lt; table &gt;元素定義表。
 
  * 使用HTML<tr>元素定義表格行。
 
