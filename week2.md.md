@@ -86,7 +86,7 @@
 
 與其他圖像的唯一區別是必須添加一個usemap屬性。
 
-該usemap值以#標籤開頭， #後跟圖像地圖的名稱，並用於在圖像和圖像地圖之間創建關係。
+該usemap值以#標籤開頭，#後跟圖像地圖的名稱，並用於在圖像和圖像地圖之間創建關係。
 
 ```html
 <img src="workplace.jpg" alt="Workplace" usemap="#workmap">
@@ -104,7 +104,7 @@
 
 然後，添加可點擊區域。
 
-可點擊區域是使用 &lt; area &gt;元素定義的。
+可點擊區域是使用 &lt; area &gt; 元素定義的。
 
 需定義可點擊區域的形狀，再附上連結。
 
@@ -246,15 +246,15 @@
 
 ## 表格
 
- * 使用HTML &lt; table &gt;元素定義表。
+ * 使用HTML &lt; table &gt; 元素定義表。
 
- * 使用HTML &lt; tr &gt;元素定義表格行。
+ * 使用HTML &lt; tr &gt; 元素定義表格行。
 
- * 使用HTML &lt; td &gt;元素定義表數據。
+ * 使用HTML &lt; td &gt; 元素定義表數據。
 
- * 使用HTML &lt; th &gt;元素定義表標題。
+ * 使用HTML &lt; th &gt; 元素定義表標題。
 
- * 使用HTML &lt; caption &gt;元素定義表格標題。
+ * 使用HTML &lt; caption &gt; 元素定義表格標題。
 
  * 使用CSSborder屬性定義邊框。
 
@@ -276,7 +276,7 @@
 
 ### 無序列表
 
-以 &lt; ul &gt;標籤開頭，每個列表項均以 &lt; li &gt;標籤開頭 。
+以 &lt; ul &gt; 標籤開頭，每個列表項均以 &lt; li &gt; 標籤開頭 。
 
 ```html
 <ul>
@@ -288,7 +288,7 @@
 
 ### 有序列表
 
-以 &lt; ol &gt;標籤開頭，每個列表項均以 &lt; li &gt;標籤開頭。
+以 &lt; ol &gt; 標籤開頭，每個列表項均以 &lt; li &gt; 標籤開頭。
 
 ```html
 <ol>
@@ -300,13 +300,13 @@
 
 ### 描述列表
 
-描述列表是術語列表
+描述列表是術語列表。
 
-&lt; dl &gt;標記定義
+&lt; dl &gt; 標記定義。
 
-&lt; dt &gt;標記定義了術語（名稱）
+&lt; dt &gt; 標記定義了術語（名稱）。
 
-&lt; dd &gt;標記描述各術語。
+&lt; dd &gt; 標記描述各術語。
 
 ```html
 <dl>
@@ -323,6 +323,7 @@
 
 Block Elements:
 
+```html
 <address>   <article>    <aside>     <blockquote>    <canvas>     <dd>      <div>   
 
 <dl>        <dt>         <fieldset>  <figcaption>    <figure>     <footer>  <form>    
@@ -332,6 +333,7 @@ Block Elements:
 <ol>        <p>          <pre>       <section>       <table>      <tfoot>   <ul> 
 
 <video>
+```
 
 Block Elements總是從新行開始。
 
@@ -343,6 +345,7 @@ Block Elements具有頂部和底部邊距，而Inline Elements則沒有。
 
 Inline Elements:
 
+```html
 <a>         <abbr>     <acronym>     <b>       <bdo>     <big>       <br>       <button>    
 
 <cite>      <code>     <dfn>         <em>      <i>       <img>       <input>    <kbd>
@@ -352,23 +355,24 @@ Inline Elements:
 <small>     <span>     <strong>      <sub>     <sup>     <textarea>  <time>     <tt>
 
 <var>
+```
 
 Inline Elements不能從新行開始，只存在於段落中。
 
 Inline Elements僅佔用必要的寬度。
 
-### <div> Elements
+### &lt; div &gt; Elements
 
-<div> Elements通常用作其他HTML元素的容器。
+&lt; div &gt; Elements通常用作其他HTML元素的容器。
 
-<div> Elements沒有必需的屬性，但是style，class和id是常見的。
+&lt; div &gt; Elements沒有必需的屬性，但是style，class和id是常見的。
 
 與CSS一起使用時，該<div> Elements可用於設置Block的樣式。
 
-### <span> Elements
+### &lt; span &gt; Elements
 
-<span> Elements是用來標記文本，或文檔的一部分。
+&lt; span &gt; Elements是用來標記文本，或文檔的一部分。
 
-<span> Elements沒有必需的屬性，但是style，class和id是常見的。
+&lt; span &gt; Elements沒有必需的屬性，但是style，class和id是常見的。
 
-與CSS一起使用時，該<span>元素可用於設置文本的樣式。
+與CSS一起使用時，該 &lt; span &gt; 元素可用於設置文本的樣式。
