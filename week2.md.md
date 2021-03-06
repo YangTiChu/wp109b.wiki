@@ -2,6 +2,8 @@
 
 # HTML
 
+[HTML特殊字符編碼](https://www.ifreesite.com/html-entities.htm)
+
 ## 超連結
 
 ```html
@@ -367,7 +369,7 @@ Inline Elements僅佔用必要的寬度。
 
 &lt; div &gt; Elements沒有必需的屬性，但是style，class和id是常見的。
 
-與CSS一起使用時，該<div> Elements可用於設置Block的樣式。
+與CSS一起使用時，該 &lt; div &gt; Elements可用於設置Block的樣式。
 
 ### &lt; span &gt; Elements
 
