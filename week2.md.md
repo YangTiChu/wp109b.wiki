@@ -138,6 +138,100 @@
 <area shape="default"  href="computer.htm">
 ```
 
+## 文字
+
+### 大小
+
+有兩種表示法。
+
+```html
+<p style="font-size:50px;">I am big</p>
+<p style="font-size:300%;">This is a paragraph.</p>
+```
+
+### 字體
+
+```html
+<p style="font-family:courier;">This is a paragraph.</p>
+```
+
+### 對齊
+
+ * 靠左對齊
+
+```html
+<p style="text-align:center;">Centered paragraph.</p>
+```
+
+ * 置中
+
+```html
+<p style="text-align:center;">Centered paragraph.</p>
+```
+
+ * 靠右對齊
+
+```html
+<p style="text-align:center;">Centered paragraph.</p>
+```
+
+## 顏色
+
+[HTML支援支援140種標準顏色名稱](https://www.w3schools.com/colors/colors_names.asp)
+
+### 顏色值
+
+ * RGB
+
+```html
+<h1 style="background-color:rgb(255, 99, 71);">...</h1>
+```
+
+ * HEX
+
+```html
+<h1 style="background-color:#ff6347;">...</h1>
+```
+
+ * HSL
+
+```html
+<h1 style="background-color:hsl(9, 100%, 64%);">...</h1>
+```
+
+ * RGBA
+
+```html
+<h1 style="background-color:rgba(255, 99, 71, 0.5);">...</h1>
+```
+
+ * HSLA
+
+```html
+<h1 style="background-color:hsla(9, 100%, 64%, 0.5);">...</h1>
+```
+
+### 文字
+
+```html
+<p style="color:DodgerBlue;">Lorem ipsum...</p>
+<p style="color:MediumSeaGreen;">Ut wisi enim...</p>
+```
+
+### 背景
+
+```html
+<h1 style="background-color:DodgerBlue;">Hello World</h1>
+<p style="background-color:Tomato;">Lorem ipsum...</p>
+```
+
+### 邊框
+
+```html
+<h1 style="border:2px solid DodgerBlue;">Hello World</h1>
+<h1 style="border:2px dotted Violet;">Hello World</h1>
+```
+
 ## 指定語言
 
 ```html
@@ -150,3 +244,125 @@
 <p title="surprised!">This is a paragraph.</p>
 ```
 
+## 表格
+
+ * 使用HTML<table>元素定義表。
+
+ * 使用HTML<tr>元素定義表格行。
+
+ * 使用HTML<td>元素定義表數據。
+
+ * 使用HTML<th>元素定義表標題。
+
+ * 使用HTML<caption>元素定義表格標題。
+
+ * 使用CSSborder屬性定義邊框。
+
+ * 使用CSSborder-collapse屬性折疊單元格邊框。
+
+ * 使用CSSpadding屬性為單元格添加填充。
+
+ * 使用CSStext-align屬性對齊單元格文本。
+
+ * 使用CSSborder-spacing屬性設置單元格之間的間距。
+
+ * 使用該colspan屬性使一個單元格跨很多列。
+
+ * 使用rowspan屬性使單元格跨很多行。
+
+ * 使用該id屬性唯一定義一個表。
+
+## 列表
+
+### 無序列表
+
+以<ul>標籤開頭，每個列表項均以<li>標籤開頭 。
+
+```html
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+```
+
+### 有序列表
+
+以<ol>標籤開頭，每個列表項均以<li>標籤開頭。
+
+```html
+<ol>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
+```
+
+### 描述列表
+
+描述列表是術語列表，以<dl>標記定義，<dt>標記定義了術語（名稱），和<dd> 標記描述各術語。
+
+```html
+<dl>
+  <dt>Coffee</dt>
+  <dd>- black hot drink</dd>
+  <dt>Milk</dt>
+  <dd>- white cold drink</dd>
+</dl>
+```
+
+## Block and inline
+
+### Block
+
+Block Elements:
+
+<address>   <article>    <aside>     <blockquote>    <canvas>     <dd>      <div>   
+
+<dl>        <dt>         <fieldset>  <figcaption>    <figure>     <footer>  <form>    
+
+<h1>-<h6>   <header>     <hr>        <li>            <main>       <nav>     <noscript>   
+
+<ol>        <p>          <pre>       <section>       <table>      <tfoot>   <ul> 
+
+<video>
+
+Block Elements總是從新行開始。
+
+Block Elements始終佔用可用的全部寬度（盡可能向左和向右伸展）。
+
+Block Elements具有頂部和底部邊距，而Inline Elements則沒有。
+
+### Inline
+
+Inline Elements:
+
+<a>         <abbr>     <acronym>     <b>       <bdo>     <big>       <br>       <button>    
+
+<cite>      <code>     <dfn>         <em>      <i>       <img>       <input>    <kbd>
+
+<label>     <map>      <object>      <output>  <q>       <samp>      <script>   <select>
+
+<small>     <span>     <strong>      <sub>     <sup>     <textarea>  <time>     <tt>
+
+<var>
+
+Inline Elements不能從新行開始，只存在於段落中。
+
+Inline Elements僅佔用必要的寬度。
+
+### <div> Elements
+
+<div> Elements通常用作其他HTML元素的容器。
+
+<div> Elements沒有必需的屬性，但是style，class和id是常見的。
+
+與CSS一起使用時，該<div> Elements可用於設置Block的樣式。
+
+### <span> Elements
+
+<span> Elements是用來標記文本，或文檔的一部分。
+
+<span> Elements沒有必需的屬性，但是style，class和id是常見的。
+
+與CSS一起使用時，該<span>元素可用於設置文本的樣式。
