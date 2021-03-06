@@ -412,13 +412,13 @@ Block Elements具有頂部和底部邊距，而Inline Elements則沒有。
 Inline Elements:
 
 ```html
-<a>         <abbr>     <acronym>     <b>       <bdo>     <big>       <br>       <button>    
+<a>        <abbr>     <acronym>    <b>       <bdo>     <big>       <br>       <button>   
 
-<cite>      <code>     <dfn>         <em>      <i>       <img>       <input>    <kbd>
+<cite>     <code>     <dfn>        <em>      <i>       <img>       <input>    <kbd>
 
-<label>     <map>      <object>      <output>  <q>       <samp>      <script>   <select>
+<label>    <map>      <object>     <output>  <q>       <samp>      <script>   <select>
 
-<small>     <span>     <strong>      <sub>     <sup>     <textarea>  <time>     <tt>
+<small>    <span>     <strong>     <sub>     <sup>     <textarea>  <time>     <tt>
 
 <var>
 ```
