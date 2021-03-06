@@ -60,9 +60,9 @@
 <a href="https://www.w3schools.com/html/" title="Go to W3Schools HTML section">Visit our HTML Tutorial</a>
 ```
 
-## 圖片
+## 圖
 
- 1. 圖片
+### 圖片
 
 ```html
 <img src="img_girl.jpg">
@@ -78,6 +78,64 @@
 
 ```html
 <img src="img_girl.jpg" alt="Girl with a jacket">
+```
+
+### 影像圖
+
+使用<img>標籤插入圖像。
+
+與其他圖像的唯一區別是必須添加一個usemap屬性。
+
+該usemap值以#標籤開頭， #後跟圖像地圖的名稱，並用於在圖像和圖像地圖之間創建關係。
+
+```html
+<img src="workplace.jpg" alt="Workplace" usemap="#workmap">
+```
+
+然後，添加一個<map>元素。
+
+所述<map>元件被用來創建圖像映射，並且通過使用所需要的鏈接到圖像name屬性。
+
+該name屬性必須具有相同的值<img>的usemap屬性。
+
+```html
+<map name="workmap">
+```
+
+然後，添加可點擊區域。
+
+可點擊區域是使用<area>元素定義的。
+
+需定義可點擊區域的形狀，再附上連結。
+
+* Shape ="rect"-定義一個矩形區域。
+
+矩形左上座標(34,44)，右下座標(270,350)。
+
+```html
+<area shape="rect" coords="34,44,270,350" href="computer.htm">
+```
+
+* Shape ="circle"-定義一個圓形區域。
+
+圓形中心點座標(337,300)，半徑44。
+
+```html
+<area shape="circle" coords="337,300,44" href="coffee.htm">
+```
+
+* Shape ="poly"-定義一個多邊形區域。
+
+需所有角座標(140,121)(181,116)(204,160)(204,222)(191,270)(140,329)(85,355)(58,352)(37,322)(40,259)(103,161)(128,147)
+
+```html
+<area shape="poly" coords="140,121,181,116,204,160,204,222,191,270,140,329,85,355,58,352,37,322,40,259,103,161,128,147" href="croissant.htm">
+```
+
+* Shape ="default"-定義整個區域。
+
+```html
+<area shape="default"  href="computer.htm">
 ```
 
 ## 指定語言
