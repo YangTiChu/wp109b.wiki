@@ -448,3 +448,105 @@ Inline Elements僅佔用必要的寬度。
 與CSS一起使用時，該 &lt; span &gt; 元素可用於設置文本的樣式。
 
 &nbsp;
+
+## 表單
+
+ * [表單](https://www.w3schools.com/html/html_forms.asp)
+
+ * [表單屬性](https://www.w3schools.com/html/html_forms_attributes.asp)
+
+ * [表單元素](https://www.w3schools.com/html/html_form_elements.asp)
+
+&nbsp;
+
+# CSS
+
+ * Inline-通過使用style HTML元素內的屬性。
+
+ * Internal-使用 &lt; style &gt; 本 &lt; head &gt; 節中的元素。
+
+ * External-通過使用 &lt; link &gt; 元素鏈接到外部CSS文件。
+
+&nbsp;
+
+## Inline CSS
+
+Inline CSS用於將唯一樣式應用於單個HTML元素。
+
+Inline CSS使用style HTML元素的屬性。
+
+```html
+<p style="color:red;">A red paragraph.</p>
+```
+
+&nbsp;
+
+## Internal CSS
+
+Internal CSS用於為單個HTML頁面定義樣式。
+
+HTML頁面的 &lt; head &gt; 部分在 &lt; style &gt; 中定義了一個Internal CSS。
+
+&nbsp;
+
+下面的示例將所有<h1>元素（在該頁面上）的文本顏色設置為藍色，並將所有 &lt; p &gt; 元素的文本顏色設置為紅色。此外，頁面將顯示為"powderblue"背景色。
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {background-color: powderblue;}
+h1   {color: blue;}
+p    {color: red;}
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+
+&nbsp;
+
+## External CSS
+
+外部樣式表用於定義許多HTML頁面的樣式。
+
+要使用外部樣式表，請在<head>每個HTML頁面的部分中添加指向其的鏈接。
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+
+外部樣式表可以在任何文本編輯器中編寫。該文件不得包含任何HTML代碼，並且必須以.css擴展名保存。
+
+&nbsp;
+
+這是"styles.css"文件的外觀。
+
+```html
+body {
+  background-color: powderblue;
+}
+h1 {
+  color: blue;
+}
+p {
+  color: red;
+}
+```
