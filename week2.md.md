@@ -489,7 +489,9 @@ HTML頁面的 &lt; head &gt; 部分在 &lt; style &gt; 中定義了一個Interna
 
 &nbsp;
 
-下面的示例將所有<h1>元素（在該頁面上）的文本顏色設置為藍色，並將所有 &lt; p &gt; 元素的文本顏色設置為紅色。此外，頁面將顯示為"powderblue"背景色。
+下面的示例將所有<h1>元素（在該頁面上）的文本顏色設置為藍色，並將所有 &lt; p &gt; 元素的文本顏色
+
+設置為紅色，頁面將顯示為"powderblue"背景色。
 
 ```html
 <!DOCTYPE html>
