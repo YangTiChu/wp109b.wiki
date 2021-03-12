@@ -6,7 +6,12 @@
 
 ## 表示法
 
-### 1. 直接放 <style:red>
+### 1. 直接放 
+
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 
 ```html
 <p style="color:blue">Hello world</p>
