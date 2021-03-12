@@ -46,7 +46,9 @@ p {
 
 一個井號，後加該元素ID
 
-&lowast; 注意元素ID在頁面中是唯一的 &lowast;
+```diff
+- &lowast; 注意元素ID在頁面中是唯一的 &lowast;
+```
 
 ```html
 <!DOCTYPE html>
