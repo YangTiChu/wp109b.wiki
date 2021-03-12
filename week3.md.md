@@ -6,7 +6,7 @@
 
 ## 表示法
 
-1. 直接放
+### 1. 直接放
 
 ```html
 <p style="color:blue">Hello world</p>
