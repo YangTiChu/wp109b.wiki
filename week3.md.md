@@ -12,7 +12,7 @@
 <p style="color:blue">Hello world</p>
 ```
 
-2. 統一放
+### 2. 統一放
 
 &dArr; 將 p 放在 &lt; style &gt; 裡，表示所有&lt; p &gt; 的格式(h1同理)。
 
@@ -35,9 +35,9 @@ p {
 </html>
 ```
 
-3. 選擇器
+###3. 選擇器
 
-### ID
+#### ID
 
 一個井號，後加該元素ID
 
