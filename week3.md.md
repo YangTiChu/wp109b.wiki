@@ -90,8 +90,8 @@ p.large {
 </style>
 <body>
 
-<p class="center">This paragraph will be red and center-aligned.</p>
-<p class="center large">This paragraph will be red, center-aligned, and in a large font-size.</p> 
+<p class="center">Hello World!</p>
+<p class="center large">Hello World!</p> 
 
 </body>
 ```
@@ -363,7 +363,10 @@ border-style屬性指定要顯示的邊框類型。
 border-style屬性可以具有一到四個值（用於頂部邊框，右側邊框，底部邊框和左側邊框）
 
 ```html
+p.mix {border-style: dotted dashed solid double;}
 ```
+
+&nbsp;
 
 #### 邊框寬度
 
@@ -372,13 +375,32 @@ border-width屬性可以具有一到四個值（用於頂部邊框，右側邊�
 可以將寬度設置為特定大小，以px、pt、cm、em、thin、medium、thick。
 
 ```html
+p.one {
+  border-style: solid;
+  border-width: 5px;
+}
+
+p.two {
+  border-style: solid;
+  border-width: medium;
+}
+
+p.three {
+  border-style: dotted;
+  border-width: 2px;
+}
+
+p.four {
+  border-style: dotted;
+  border-width: thick;
+}
 ```
 
 &nbsp;
 
 #### 邊框顏色
 
-border-color屬性可以具有一到四個值（用於頂部邊框，右側邊框，底部邊框和左側邊框）
+border-color屬性可以具有一到四個值（用於頂部邊框，右側邊框，底部邊框和左側邊框）。
 
 ```html
 p{
@@ -391,7 +413,7 @@ p{
 
 #### 邊
 
-能直接指定邊的樣式
+能直接指定邊的樣式。
 
 ```html
 p {
@@ -557,7 +579,7 @@ CSSmax-width屬性用於設置元素的最大寬度。
 
 &nbsp;
 
-該height和width屬性可能具有以下值
+該height和width屬性可能具有以下值:
 
 * auto-這是默認設置。瀏覽器計算高度和寬度。
 
@@ -877,7 +899,7 @@ a:hover, a:active {
 
 * 無序列表&lt;ul&gt;-列表項用項目符號標記。
 
-* 有序列表&lt;ol&gt;）-列表項用數字或字母標記。
+* 有序列表&lt;ol&gt;-列表項用數字或字母標記。
 
 &nbsp;
 
@@ -947,7 +969,7 @@ ul.b {
 
 list-style-type:none屬性還可用於刪除標記/項目符號。
 
-請注意，該列表還具有默認邊距和填充，要刪除此內容，請在&lt;ul&gt;或&lt;ol&gt;中添加margin:0和padding:0
+請注意，該列表還具有默認邊距和填充，要刪除此內容，請在&lt;ul&gt;或&lt;ol&gt;中添加margin: 0和padding: 0
 
 ```html
 ul {
@@ -1086,13 +1108,13 @@ a {
 設置width塊級元素的會阻止其延伸到其容器的邊緣。然後，您可以將邊距設置為自動，以將元素在其容器中水平居中。元素將佔用指定的寬度，剩餘空間將在兩個邊距之間平均分配。
 
 div.ex1
-	
+
 &uArr;此&lt;div&gt;元素的寬度為500px，邊距設置為auto。
 
 max-width在這種情況下，使用代替將改善瀏覽器對小窗口的處理。當使站點在小型設備上可用時，這一點很重要。
 
 div.ex2
-	
+
 &uArr;此&lt;div&gt;元素的最大寬度為500px，邊距設置為auto。
 
 ```html
