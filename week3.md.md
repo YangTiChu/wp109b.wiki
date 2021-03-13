@@ -69,8 +69,6 @@ p {
 
 p &bull; 後接類名，表只有 p 適用。
 
-&nbsp;
-
 用class引用。
 
 ```diff
@@ -466,7 +464,7 @@ border-style: dotted solid;
 
 左右邊框是實線
 
-&nbsp
+&nbsp;
 
 border-style屬性具有一個值。
 
