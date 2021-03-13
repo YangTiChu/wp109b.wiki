@@ -150,3 +150,24 @@ h1, h2, p {
   color: red;
 }
 ```
+
+&nbsp;
+
+## 註釋
+
+放置在 &lt; style &gt; 元素內，以開頭 &frasl; &lowast; 和結尾 &lowast; &frasl;
+
+放置在 &lt; body &gt; 元素內，以開頭 &lt;!&minus;&minus;和結尾&minus;&minus;&gt;
+
+```html
+<style>
+/* 你好我是註釋 */
+p {
+  color: red;  /* 你好我是註釋 */
+}
+</style>
+<body>
+<p>Hello World!</p>
+<!-- 你好我是註釋 -->
+</body>
+```
