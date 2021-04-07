@@ -42,3 +42,35 @@ div ~ p {
 }
 
 ```
+
+# float
+
+* left
+
+```html
+img {
+  float: left;
+}
+```
+
+* right
+
+```html
+img {
+  float: right;
+}
+```
+
+* none
+
+```html
+img {
+  float: none;
+}
+```
+
+* inherit
+
+繼承其父級的float值
+
+# clear and clearfix
