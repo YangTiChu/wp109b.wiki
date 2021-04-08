@@ -334,10 +334,100 @@ h1::after {
 ```
 
 &nbsp;
+
+#### ::selection
+
+```html
+::selection {
+  color: red;
+  background: yellow;
+}
+```
 &nbsp;
+
+## opacity 
+
+```html
+img {
+  opacity: 0.5;
+}
+img {
+  opacity: 0.5;
+}
+
+img:hover {
+  opacity: 1.0;
+}
+img:hover {
+  opacity: 0.5;
+}
+div {
+  opacity: 0.3;
+}
+div {
+  background: rgba(76, 175, 80, 0.3) /* Green background with 30% opacity */
+}
+```
+
 &nbsp;
+
+Example
+
+```html
+<html>
+<head>
+<style>
+div.background {
+  background: url(klematis.jpg) repeat;
+  border: 2px solid black;
+}
+
+div.transbox {
+  margin: 30px;
+  background-color: #ffffff;
+  border: 1px solid black;
+  opacity: 0.6;
+}
+
+div.transbox p {
+  margin: 5%;
+  font-weight: bold;
+  color: #000000;
+}
+</style>
+</head>
+<body>
+
+<div class="background">
+  <div class="transbox">
+    <p>This is some text that is placed in the transparent box.</p>
+  </div>
+</div>
+
+</body>
+</html>
+```
+
 &nbsp;
+
+## 導航欄
+
+[導航欄](https://www.w3schools.com/css/css_navbar.asp)
+
 &nbsp;
+
+## 下拉式選單
+
+[下拉式選單](https://www.w3schools.com/css/css_dropdowns.asp)
+
 &nbsp;
+
+## 圖片庫
+
+[圖片庫](https://www.w3schools.com/css/css_image_gallery.asp)
+
 &nbsp;
+
+&nbsp;
+
 &nbsp;
