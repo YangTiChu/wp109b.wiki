@@ -1,6 +1,6 @@
 # Week 4 note
 
-#ㄖCSS
+# CSS
 
 ## 選擇器
 
