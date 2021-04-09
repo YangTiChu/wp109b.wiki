@@ -42,10 +42,9 @@ div + p {
 div ~ p {
   background-color: yellow;
 }
-
 ```
 
-& nbsp;
+&nbsp;
 
 ## float
 
