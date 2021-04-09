@@ -450,23 +450,23 @@ div.transbox p {
 
 ### 圖像導航列表
 
-* %23 navlist {position：relative;}-位置設置為相對，以允許在其中進行絕對定位。
+* #navlist {position：relative;}-位置設置為相對，以允許在其中進行絕對定位。
 
-* %23 navlist li {margin：0; padding：0; list-style：none; position：absolute; top：0;}-邊距和padding設置為0，刪除了list-style，並且所有列表項都位於絕對位置。
+* #navlist li {margin：0; padding：0; list-style：none; position：absolute; top：0;}-邊距和padding設置為0，刪除了list-style，並且所有列表項都位於絕對位置。
 
-* %23 navlist li，#navlist a {height：44px; display：block;}-所有圖片的高度均為44px。
+* #navlist li，#navlist a {height：44px; display：block;}-所有圖片的高度均為44px。
 
-* %23 home {left：0px; width：46px;}-一直定位到最左側，圖像的寬度為46px。
+* #home {left：0px; width：46px;}-一直定位到最左側，圖像的寬度為46px。
 
-* %23 home {background：url（img_navsprites.gif）0 0;}-定義背景圖片及其位置（左側0px，頂部0px）。
+* #home {background：url（img_navsprites.gif）0 0;}-定義背景圖片及其位置（左側0px，頂部0px）。
 
-* %23 prev {left：63px; width：43px;}-位於右側63px（#home寬度46px +項目之間的一些額外空間），寬度為43px。
+* #prev {left：63px; width：43px;}-位於右側63px（#home寬度46px +項目之間的一些額外空間），寬度為43px。
 
-* %23 prev {background：url（'img_navsprites.gif'）-47px 0;}-將背景圖片定義為右側47px（#home寬度46px + 1px分隔線）。
+* #prev {background：url（'img_navsprites.gif'）-47px 0;}-將背景圖片定義為右側47px（#home寬度46px + 1px分隔線）。
 
-* %23 next {left：129px; width：43px;}-定位在右側129px（#prev的開始為63px + #prev的寬度為43px +多餘的空格），寬度為43px。
+* #next {left：129px; width：43px;}-定位在右側129px（#prev的開始為63px + #prev的寬度為43px +多餘的空格），寬度為43px。
 
-* %23 next {background：url（'img_navsprites.gif'）-91px 0;}-定義右側的背景圖片91px（#home寬度46px + 1px分隔線+ #prev寬度43px + 1px分隔線）。
+* #next {background：url（'img_navsprites.gif'）-91px 0;}-定義右側的背景圖片91px（#home寬度46px + 1px分隔線+ #prev寬度43px + 1px分隔線）。
 
 ```html
 <!DOCTYPE html>
@@ -525,7 +525,7 @@ div.transbox p {
 
 ### 圖像懸停效果
 
-* %23 home a：hover {background：url（'img_navsprites_hover.gif'）0 -45px;}-對於所有三個懸停圖像，我們指定了相同的背景位置，僅向下移動了45px。
+* #home a：hover {background：url（'img_navsprites_hover.gif'）0 -45px;}-對於所有三個懸停圖像，我們指定了相同的背景位置，僅向下移動了45px。
 
 ```html
 #home a:hover {
@@ -543,5 +543,375 @@ div.transbox p {
 
 &nbsp;
 
+## Attribute Selectors
+
+[屬性選擇器](https://www.w3schools.com/css/css_attribute_selectors.asp)
+
+## 表單
+
+* input[type=text] -僅選擇文本字段
+
+* input[type=password] -僅選擇密碼字段
+
+* input[type=number] -僅選擇數字字段
+
+* 等等..
+
+可使用之前學過的屬性。
+
+範例:
+
+```html
+input {
+  width: 100%;
+}
+
+input[type=text] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+input[type=text] {
+  border: 2px solid red;
+  border-radius: 4px;
+}
+
+input[type=text] {
+  border: none;
+  border-bottom: 2px solid red;
+}
+
+input[type=text] {
+  background-color: #3CBC8D;
+  color: white;
+}
+```
 
 &nbsp;
+
+### 重點投入
+
+```html
+<style> 
+input[type=text] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 1px solid #555;
+  outline: none;
+}
+
+input[type=text]:focus {
+  background-color: lightblue;
+}
+</style>
+<body>
+<form>
+  <label for="fname">First Name</label>
+  <input type="text" id="fname" name="fname" value="John">
+  <label for="lname">Last Name</label>
+  <input type="text" id="lname" name="lname" value="Doe">
+</form>
+</body>
+```
+
+&nbsp;
+
+```html
+<style> 
+input[type=text] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 3px solid #ccc;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+  outline: none;
+}
+
+input[type=text]:focus {
+  border: 3px solid #555;
+}
+</style>
+<body>
+<form>
+  <label for="fname">First Name</label>
+  <input type="text" id="fname" name="fname" value="John">
+  <label for="lname">Last Name</label>
+  <input type="text" id="lname" name="lname" value="Doe">
+</form>
+</body>
+```
+
+&nbsp;
+
+### 輸入帶有圖標/圖像
+
+```html
+<style> 
+input[type=text] {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+  background-image: url('searchicon.png');
+  background-position: 10px 10px; 
+  background-repeat: no-repeat;
+  padding: 12px 20px 12px 40px;
+}
+</style>
+<body>
+<form>
+  <input type="text" name="search" placeholder="Search..">
+</form>
+</body>
+```
+
+&nbsp;
+
+### 動畫搜索輸入
+
+```html
+<style> 
+input[type=text] {
+  width: 130px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+  background-image: url('searchicon.png');
+  background-position: 10px 10px; 
+  background-repeat: no-repeat;
+  padding: 12px 20px 12px 40px;
+  transition: width 0.4s ease-in-out;
+}
+
+input[type=text]:focus {
+  width: 100%;
+}
+</style>
+<body>
+<form>
+  <input type="text" name="search" placeholder="Search..">
+</form>
+</body>
+```
+
+&nbsp;
+
+### 樣式文本區域
+
+```html
+<style> 
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 12px 20px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  font-size: 16px;
+  resize: none;
+}
+</style>
+<body>
+<form>
+  <textarea>Some text...</textarea>
+</form>
+</body>
+```
+
+&nbsp;
+
+### 樣式選擇菜單
+
+```html
+<style> 
+select {
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: #f1f1f1;
+}
+</style>
+<body>
+<form>
+  <select id="country" name="country">
+  <option value="au">Australia</option>
+  <option value="ca">Canada</option>
+  <option value="usa">USA</option>
+  </select>
+</form>
+</body>
+```
+
+&nbsp;
+
+### 樣式輸入按鈕
+
+```html
+<style> 
+input[type=button], input[type=submit], input[type=reset] {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 16px 32px;
+  text-decoration: none;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+</style>
+<body>
+<input type="button" value="Button">
+<input type="reset" value="Reset">
+<input type="submit" value="Submit">
+</body>
+```
+
+&nbsp;
+
+### 回應形式
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+label {
+  padding: 12px 12px 12px 0;
+  display: inline-block;
+}
+
+input[type=submit] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+.col-25 {
+  float: left;
+  width: 25%;
+  margin-top: 6px;
+}
+
+.col-75 {
+  float: left;
+  width: 75%;
+  margin-top: 6px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .col-25, .col-75, input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+</style>
+</head>
+<body>
+
+<h2>Responsive Form</h2>
+<p>Resize the browser window to see the effect. When the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other.</p>
+
+<div class="container">
+  <form action="/action_page.php">
+  <div class="row">
+    <div class="col-25">
+      <label for="fname">First Name</label>
+    </div>
+    <div class="col-75">
+      <input type="text" id="fname" name="firstname" placeholder="Your name..">
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-25">
+      <label for="lname">Last Name</label>
+    </div>
+    <div class="col-75">
+      <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-25">
+      <label for="country">Country</label>
+    </div>
+    <div class="col-75">
+      <select id="country" name="country">
+        <option value="australia">Australia</option>
+        <option value="canada">Canada</option>
+        <option value="usa">USA</option>
+      </select>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-25">
+      <label for="subject">Subject</label>
+    </div>
+    <div class="col-75">
+      <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+    </div>
+  </div>
+  <div class="row">
+    <input type="submit" value="Submit">
+  </div>
+  </form>
+</div>
+
+</body>
+</html>
+```
+
+&nbsp;
+
+## 網站佈局
+
+[網站佈局](https://www.w3schools.com/css/css_website_layout.asp)
+
+&nbsp;
+
+## CSS圓角
+
+[圓角](https://www.w3schools.com/css/css3_borders.asp)
