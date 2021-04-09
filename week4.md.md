@@ -428,6 +428,120 @@ div.transbox p {
 
 &nbsp;
 
+## Image sprites
+
+### 簡單示例
+
+* &lt; img id="home" src="img_trans.gif" &gt; -僅定義小的透明圖像，因為src屬性不能為空。顯示的圖像將是我們在CSS中指定的背景圖像。
+
+* width: 46px; height: 44px; -定義我們要使用的圖像部分。
+
+* background: url(img_navsprites.gif) 0 0; -定義背景圖片及其位置（左側0px，頂部0px）。
+
+```html
+#home {
+  width: 46px;
+  height: 44px;
+  background: url(img_navsprites.gif) 0 0;
+}
+```
+
 &nbsp;
+
+### 圖像導航列表
+
+* %23 navlist {position：relative;}-位置設置為相對，以允許在其中進行絕對定位。
+
+* %23 navlist li {margin：0; padding：0; list-style：none; position：absolute; top：0;}-邊距和padding設置為0，刪除了list-style，並且所有列表項都位於絕對位置。
+
+* %23 navlist li，#navlist a {height：44px; display：block;}-所有圖片的高度均為44px。
+
+* %23 home {left：0px; width：46px;}-一直定位到最左側，圖像的寬度為46px。
+
+* %23 home {background：url（img_navsprites.gif）0 0;}-定義背景圖片及其位置（左側0px，頂部0px）。
+
+* %23 prev {left：63px; width：43px;}-位於右側63px（#home寬度46px +項目之間的一些額外空間），寬度為43px。
+
+* %23 prev {background：url（'img_navsprites.gif'）-47px 0;}-將背景圖片定義為右側47px（#home寬度46px + 1px分隔線）。
+
+* %23 next {left：129px; width：43px;}-定位在右側129px（#prev的開始為63px + #prev的寬度為43px +多餘的空格），寬度為43px。
+
+* %23 next {background：url（'img_navsprites.gif'）-91px 0;}-定義右側的背景圖片91px（#home寬度46px + 1px分隔線+ #prev寬度43px + 1px分隔線）。
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#navlist {
+  position: relative;
+}
+
+#navlist li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position: absolute;
+  top: 0;
+}
+
+#navlist li, #navlist a {
+  height: 44px;
+  display: block;
+}
+
+#home {
+  left: 0px;
+  width: 46px;
+  background: url('img_navsprites.gif') 0 0;
+}
+
+#prev {
+  left: 63px;
+  width: 43px;
+  background: url('img_navsprites.gif') -47px 0;
+}
+
+#next {
+  left: 129px;
+  width: 43px;
+  background: url('img_navsprites.gif') -91px 0;
+}
+</style>
+</head>
+<body>
+
+<ul id="navlist">
+  <li id="home"><a href="default.asp"></a></li>
+  <li id="prev"><a href="css_intro.asp"></a></li>
+  <li id="next"><a href="css_syntax.asp"></a></li>
+</ul>
+
+</body>
+</html>
+```
+
+&nbsp;
+
+### 圖像懸停效果
+
+* %23 home a：hover {background：url（'img_navsprites_hover.gif'）0 -45px;}-對於所有三個懸停圖像，我們指定了相同的背景位置，僅向下移動了45px。
+
+```html
+#home a:hover {
+  background: url('img_navsprites_hover.gif') 0 -45px;
+}
+
+#prev a:hover {
+  background: url('img_navsprites_hover.gif') -47px -45px;
+}
+
+#next a:hover {
+  background: url('img_navsprites_hover.gif') -91px -45px;
+}
+```
+
+&nbsp;
+
 
 &nbsp;
