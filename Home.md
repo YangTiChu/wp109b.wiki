@@ -8,7 +8,7 @@
 
 * [第四週](week4.md)
 
-五到八週JS，皆在資料夾，可用Visual Studio Code開啟，故不多整理。
+五.八.九.十週JS，皆在資料夾，可用Visual Studio Code開啟，故不多整理。
 
 * [第五週](week5.md)
 
